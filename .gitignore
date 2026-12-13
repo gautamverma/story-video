@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Caches and outputs
+work/
+output/
+
+# Style reference crops are cut from third-party comic scans: keep them out of git
+assets/style/
+# Character reference pictures, if a registry is added
+characters/*/refs/
+
+# Environment
+.env
+
+# OS
+.DS_Store

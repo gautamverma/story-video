@@ -1,0 +1,6 @@
+boto3==1.44.14
+pillow==13.0.0
+numpy==2.4.6
+moviepy==1.0.3
+imageio==2.38.2
+imageio-ffmpeg==0.8.2

@@ -1,0 +1,376 @@
+{
+  "title": "जंगल का मायावी तालाब",
+  "title_narration": "सुनिए एक बहादुर राजकुमार और जंगल के रहस्यमयी तालाब की कहानी।",
+  "characters": {
+    "aarav": {
+      "display_name": "आरव",
+      "gender": "male",
+      "age": "young",
+      "speaks": true,
+      "voice_style": "clear, youthful, brave",
+      "visual": "Indian prince about 18 years old, lean athletic build, warm brown skin, sharp dark eyes, short black hair, wearing a deep blue knee-length tunic with gold embroidery, white fitted trousers, a red sash at the waist, a small gold crown-band on his forehead, gold earrings, carrying a wooden bow and a leather quiver of arrows on his back"
+    },
+    "yaksha": {
+      "display_name": "यक्ष (वनदेव)",
+      "gender": "male",
+      "age": "adult",
+      "speaks": true,
+      "voice_style": "deep, booming, thunder-like, later calm and warm",
+      "visual": "towering giant forest spirit, three times human height, dark green-tinted skin, broad muscular chest, long beard of leaves, eyes glowing like burning embers orange-red, crown of green twisting vines with small flowers on his head, wearing a brown bark-and-leaf waistcloth, bare arms with wooden bead bracelets"
+    },
+    "horse": {
+      "display_name": "आरव का घोड़ा",
+      "gender": "none",
+      "age": "adult",
+      "speaks": false,
+      "voice_style": "none",
+      "visual": "tall chestnut-brown horse with a white blaze on its face, black mane, red royal saddle blanket with gold trim, tired and sweaty"
+    },
+    "golden_deer": {
+      "display_name": "सुनहरा हिरण",
+      "gender": "none",
+      "age": "adult",
+      "speaks": false,
+      "voice_style": "none",
+      "visual": "graceful deer with shimmering golden coat, slender legs, branching golden antlers, gentle dark eyes"
+    },
+    "statues": {
+      "display_name": "पत्थर की मूर्तियां",
+      "gender": "none",
+      "age": "adult",
+      "speaks": false,
+      "voice_style": "none",
+      "visual": "dozens of grey stone statues of travelers, merchants in turbans and soldiers with spears, frozen mid-motion with hands stretched toward the water, mossy and weathered, wearing the simple carved clothes of their trades"
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "setting": "Suryagarh kingdom, bright morning, palace courtyard and city",
+      "characters": [
+        "aarav"
+      ],
+      "framing": "wide",
+      "image_prompt": "Wide shot of a sunny Indian kingdom with a grand sandstone palace, domes and flags on a hill, a bustling town below. Clear empty blue sky in the top third. In the foreground courtyard [aarav] stands proudly holding his bow, looking toward the distant forest.",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "बहुत समय पहले की बात है, सूर्यगढ़ नाम के एक राज्य में आरव नाम का एक युवा राजकुमार रहता था।"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "वह बहुत बहादुर और धनुर्विद्या में निपुण था, लेकिन अक्सर बिना सोचे-समझे काम कर बैठता था।"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "setting": "Dense Vindhya forest, scorching noon",
+      "characters": [
+        "aarav",
+        "horse",
+        "golden_deer"
+      ],
+      "framing": "medium",
+      "image_prompt": "Hot noon in a dense forest, harsh sunlight through tall trees, open pale sky above. [golden_deer] leaps away on the right. [aarav] gallops after it on [horse], bow in hand, leaning forward. Dusty golden light.",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "गर्मियों की एक तपती दोपहर को, आरव एक सुनहरे हिरण का पीछा करते हुए विंध्य के घने जंगल में बहुत दूर निकल गया।"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "जब तक उसे एहसास हुआ कि वह रास्ता भटक गया है, तब तक सूरज सिर पर चढ़ चुका था।"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "प्यास के मारे उसका गला सूख रहा था और उसका घोड़ा भी बुरी तरह थक चुका था।"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "setting": "Open clearing with a clear lotus pond under banyan trees",
+      "characters": [
+        "aarav",
+        "horse"
+      ],
+      "framing": "wide",
+      "image_prompt": "Wide shot of [aarav] leading tired [horse] out of thick bamboo into an open clearing. In the middle lies a crystal clear pond with pink lotuses, shaded by ancient banyan trees. Calm, shimmering water. Open sky and leafy canopy in the top third.",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "घने बांस की झाड़ियों को पार करते हुए वह एक खुले मैदान में पहुँचा।"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "मैदान के बीचों-बीच एक बेहद साफ पानी का तालाब था,"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "जो पुराने बरगद के पेड़ों की छाया से ढका था और जिसमें गुलाबी कमल खिले हुए थे।"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "setting": "Edge of the pond, midday",
+      "characters": [
+        "aarav",
+        "horse"
+      ],
+      "framing": "close-up",
+      "image_prompt": "Close-up of [aarav] kneeling at the pond edge with cupped hands full of water, frozen in surprise just before drinking, drops falling from his fingers, startled eyes looking up. [horse] stands blurred behind. Empty leafy space above.",
+      "lines": [
+        {
+          "kind": "speech",
+          "speaker": "aarav",
+          "text": "आखिरकार!"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "आरव ने राहत की सांस ली और घोड़े से नीचे कूद पड़ा।"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "वह दौड़कर तालाब के किनारे गया, घुटनों के बल बैठा और पानी पीने के लिए अपनी अंजुली भरी।"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "शांत जंगल में बादलों की गरज जैसी एक भारी आवाज़ गूंजी।"
+        },
+        {
+          "kind": "speech",
+          "speaker": "yaksha",
+          "text": "रुक जाओ, युवा राजकुमार!"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "setting": "Pond surface, mist rising over lotuses",
+      "characters": [
+        "aarav",
+        "yaksha"
+      ],
+      "framing": "medium",
+      "image_prompt": "Low angle: a huge misty [yaksha] rises from fog above the lotus pond, glowing ember eyes, arms wide. [aarav] kneels at the shore in the foreground, frozen, water dripping from his hands. Clear empty misty space in the top third.",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "आरव वहीं जम गया और उसकी उंगलियों से पानी की बूंदें नीचे गिरने लगीं।"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "कमलों के ऊपर उठे कोहरे में से एक विशालकाय यक्ष प्रकट हुआ--"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "वह जंगल का एक देवता था, जिसकी आंखें जलते अंगारों की तरह चमक रही थीं और सिर पर लताओं का मुकुट सजा था।"
+        },
+        {
+          "kind": "speech",
+          "speaker": "yaksha",
+          "text": "यह पानी जंगल की आत्माओं का है। जो भी मेरी पहेली का उत्तर दिए बिना इसे पिएगा,"
+        },
+        {
+          "kind": "speech",
+          "speaker": "yaksha",
+          "text": "वह ठीक तुम्हारे आसपास खड़े इन लोगों की तरह पत्थर की मूर्ति बन जाएगा।"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "setting": "Pond shore with stone statues",
+      "characters": [
+        "aarav",
+        "statues",
+        "yaksha"
+      ],
+      "framing": "wide",
+      "image_prompt": "Wide shot of the pond shore scattered with many [statues] frozen reaching toward the water. [aarav] stands in the middle, turning around in shock, hands lowered. Faint misty [yaksha] looms far behind the lotuses. Empty hazy sky above.",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "आरव ने चारों ओर देखा और दंग रह गया।"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "तालाब के किनारों पर दर्जनों पत्थर की मूर्तियां बिखरी पड़ी थीं--राहगीर, व्यापारी और सैनिक--"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "जो पानी पीने के लिए हाथ बढ़ाते समय ही पत्थर बन गए थे।"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "setting": "Pond shore, the riddle",
+      "characters": [
+        "aarav",
+        "yaksha"
+      ],
+      "framing": "medium",
+      "image_prompt": "[aarav] stands respectfully at the shore with hands lowered and head slightly bowed. Opposite him the giant [yaksha] smiles with arms folded across his chest, glowing eyes, mist swirling over the lotuses. Open space above.",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "आरव ने सम्मानपूर्वक अपने हाथ नीचे कर लिए और कहा,"
+        },
+        {
+          "kind": "speech",
+          "speaker": "aarav",
+          "text": "हे वनदेव, मैं बहुत प्यासा हूँ। आप अपनी पहेली पूछिए, मैं उसका उत्तर अवश्य दूंगा।"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "यक्ष मुस्कुराया और अपनी विशाल भुजाएं बांधते हुए बोला,"
+        },
+        {
+          "kind": "speech",
+          "speaker": "yaksha",
+          "text": "ठीक है। तो बताओ: मेरे पास शहर हैं, पर घर नहीं। मेरे पास पहाड़ हैं, पर पेड़ नहीं।"
+        },
+        {
+          "kind": "speech",
+          "speaker": "yaksha",
+          "text": "मेरे पास पानी है, पर मछलियां नहीं। बताओ मैं कौन हूँ?"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "setting": "Aarav thinking, calm moment",
+      "characters": [
+        "aarav"
+      ],
+      "framing": "close-up",
+      "image_prompt": "Close-up of [aarav]'s face, eyes closed in a deep calm breath, a drop of sweat on his brow, soft dappled light behind, blurred lotuses. Empty soft background in the top third.",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "प्यास के कारण आरव का गला जल रहा था, जिससे उसके मन में आया कि जो भी पहला शब्द दिमाग में आए, बोल दे।"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "लेकिन तभी उसे अपने राजगुरु की सीख याद आई:"
+        },
+        {
+          "kind": "thought",
+          "speaker": "aarav",
+          "text": "जल्दबाजी करने वाले मन को केवल परछाइयां दिखती हैं; शांत मन ही सत्य को देख पाता है।"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "उसने एक गहरी सांस ली और पहेली के संकेतों पर ध्यान से विचार किया।"
+        },
+        {
+          "kind": "thought",
+          "speaker": "aarav",
+          "text": "बिना लोगों और घरों के शहर... बिना जीवों के पानी..."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "setting": "Pond shore, answer and praise",
+      "characters": [
+        "aarav",
+        "yaksha"
+      ],
+      "framing": "medium",
+      "image_prompt": "[aarav] smiles confidently, standing straight and facing up at the giant [yaksha]. The yaksha's ember eyes have softened and he nods approvingly. Light breaks through the mist over the lotus pond. Open bright space above.",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "राजकुमार के चेहरे पर एक मुस्कान फैल गई। उसने स्पष्ट स्वर में उत्तर दिया,"
+        },
+        {
+          "kind": "speech",
+          "speaker": "aarav",
+          "text": "आप एक नक्शा (मानचित्र) हैं!"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "यक्ष की चमकती आंखें शांत हो गईं और उसने प्रसन्न होकर सिर हिलाया।"
+        },
+        {
+          "kind": "speech",
+          "speaker": "yaksha",
+          "text": "राजकुमार, तुम्हारे साहस के साथ-साथ तुम्हारी बुद्धि भी अद्भुत है।"
+        },
+        {
+          "kind": "speech",
+          "speaker": "yaksha",
+          "text": "अधिकतर लोग अपनी प्यास के आगे अपनी सोचने-समझने की शक्ति खो बैठते हैं।"
+        },
+        {
+          "kind": "speech",
+          "speaker": "yaksha",
+          "text": "तुम जितना चाहो पानी पियो और अपनी आगे की यात्रा के लिए भी साथ ले जाओ।"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "setting": "Pond shore, late afternoon, farewell",
+      "characters": [
+        "aarav",
+        "yaksha",
+        "horse"
+      ],
+      "framing": "wide",
+      "image_prompt": "Wide shot, warm golden afternoon light over the lotus pond. [aarav] bows with joined hands to the gentle giant [yaksha], who smiles among the lotuses. [horse] drinks from the pond nearby, refreshed. Open sky above.",
+      "lines": [
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "आरव ने ठंडा और मीठा पानी पिया, जिससे तुरंत उसकी सारी थकान मिट गई और शरीर में नई ऊर्जा आ गई।"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "सूर्यगढ़ लौटने से पहले उसने यक्ष को झुककर प्रणाम किया--वह न केवल पानी के लिए आभारी था,"
+        },
+        {
+          "kind": "narration",
+          "speaker": "narrator",
+          "text": "बल्कि इस बात के लिए भी कि उसे यह याद दिलाया गया कि धैर्य ही एक शासक की सबसे बड़ी शक्ति होती है।"
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "narration_display": "voice_only",
+  "bakeoff_scenes": [
+    5,
+    6,
+    8
+  ]
+}

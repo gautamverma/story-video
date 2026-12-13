@@ -1,0 +1,8 @@
+{
+  "series": null,
+  "title": "जंगल का मायावी तालाब",
+  "target_scenes": [8, 10],
+  "style_ref": "assets/style/park_ramu.png",
+  "image_pipeline": {"content": "sd35_large", "restyle": true, "per_scene": 2},
+  "voices": {"yaksha": ["Arjun", "generative", 0.84]}
+}
